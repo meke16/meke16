@@ -74,12 +74,12 @@ A web application exploring Go development with the Goravel framework.
 
 `Go` · `Goravel`
 
-## GitHub
+## Find me on GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=meke16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E3342F&text_color=E6EDF3&icon_color=E3342F" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meke16&layout=compact&hide_border=true&bg_color=0D1117&title_color=E3342F&text_color=E6EDF3" alt="Most used languages" />
+[![GitHub profile](https://img.shields.io/badge/Visit-My%20GitHub%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16)
+[![Repositories](https://img.shields.io/badge/Browse-My%20Repositories-E3342F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16?tab=repositories)
 
 </div>
 
