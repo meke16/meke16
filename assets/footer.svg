@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for visiting</title><desc id="desc">Keep building practical things.</desc>
+  <defs><linearGradient id="line"><stop stop-color="#6c1d25"/><stop offset=".5" stop-color="#e3342f"/><stop offset="1" stop-color="#6c1d25"/></linearGradient></defs>
+  <path d="M80 18h840" stroke="url(#line)" stroke-width="2"/>
+  <text x="500" y="57" text-anchor="middle" fill="#c5cbd3" font-family="ui-monospace,monospace" font-size="14" letter-spacing="1">THANKS FOR VISITING  ·  KEEP BUILDING</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title desc">
+  <title id="title">Medical Expert System</title><desc id="desc">FastAPI backend and React frontend for symptom-based guidance.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15171d"/><stop offset="1" stop-color="#241013"/></linearGradient><linearGradient id="red"><stop stop-color="#f05249"/><stop offset="1" stop-color="#a92228"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="174" rx="18" fill="url(#bg)" stroke="#3a2428" stroke-width="2"/><rect x="1" y="1" width="7" height="174" rx="3" fill="url(#red)"/>
+  <g transform="translate(34 42)" fill="none" stroke="#ff746d" stroke-width="2"><rect width="58" height="58" rx="14" fill="#e3342f" fill-opacity=".12"/><path d="M29 13v36M13 31h32"/><circle cx="29" cy="31" r="21"/></g>
+  <text x="118" y="62" fill="#f5f5f5" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Medical Expert System</text>
+  <text x="118" y="94" fill="#b8bec8" font-family="Inter,system-ui,sans-serif" font-size="16">A full-stack project for symptom-based guidance and reports.</text>
+  <g transform="translate(118 119)" font-family="ui-monospace,monospace" font-size="12" fill="#ffaaa5"><text>Python</text><text x="60">/</text><text x="76">FastAPI</text><text x="142">/</text><text x="158">React</text><text x="205">/</text><text x="221">Vite</text></g>
+  <text x="929" y="95" fill="#f87171" font-family="ui-monospace,monospace" font-size="22">↗</text>
+</svg>

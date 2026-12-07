@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title desc">
+  <title id="title">Go Blog</title><desc id="desc">A web application exploring Go development with the Goravel framework.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15171d"/><stop offset="1" stop-color="#241013"/></linearGradient><linearGradient id="red"><stop stop-color="#f05249"/><stop offset="1" stop-color="#a92228"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="174" rx="18" fill="url(#bg)" stroke="#3a2428" stroke-width="2"/><rect x="1" y="1" width="7" height="174" rx="3" fill="url(#red)"/>
+  <g transform="translate(34 42)" fill="none" stroke="#ff746d" stroke-width="2"><rect width="58" height="58" rx="14" fill="#e3342f" fill-opacity=".12"/><path d="m18 21-9 8 9 8m22-16 9 8-9 8M34 16l-9 28"/></g>
+  <text x="118" y="62" fill="#f5f5f5" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700">Go Blog</text>
+  <text x="118" y="94" fill="#b8bec8" font-family="Inter,system-ui,sans-serif" font-size="16">Exploring Go web development with the Goravel framework.</text>
+  <g transform="translate(118 119)" font-family="ui-monospace,monospace" font-size="12" fill="#ffaaa5"><text>Go</text><text x="26">/</text><text x="42">Goravel</text><text x="103">/</text><text x="119">Web Development</text></g>
+  <text x="929" y="95" fill="#f87171" font-family="ui-monospace,monospace" font-size="22">↗</text>
+</svg>

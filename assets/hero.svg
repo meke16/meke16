@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cherinet Habtamu — Full-stack Developer</title>
+  <desc id="desc">Building practical web applications, APIs, and admin tools.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11151c"/><stop offset="1" stop-color="#190d10"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fb5148"/><stop offset="1" stop-color="#9f171d"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1060" cy="42" r="120" fill="#e3342f" opacity=".15" filter="url(#glow)"/>
+  <path d="M0 278H1200" stroke="url(#accent)" stroke-width="3"/>
+  <rect x="72" y="55" width="10" height="188" rx="5" fill="url(#accent)"/>
+  <text x="110" y="85" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">CHERINET HABTAMU  /  MEKE16</text>
+  <text x="108" y="153" fill="#f3f4f6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="700">Full-stack Developer</text>
+  <text x="110" y="198" fill="#c5cbd3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="21">Practical applications. Thoughtful engineering.</text>
+  <g transform="translate(110 224)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <rect width="104" height="28" rx="14" fill="#e3342f" fill-opacity=".16" stroke="#e3342f" stroke-opacity=".55"/><text x="18" y="19" fill="#ffb4ae">FRONTEND</text>
+    <rect x="116" width="91" height="28" rx="14" fill="#e3342f" fill-opacity=".16" stroke="#e3342f" stroke-opacity=".55"/><text x="134" y="19" fill="#ffb4ae">BACKEND</text>
+    <rect x="219" width="65" height="28" rx="14" fill="#e3342f" fill-opacity=".16" stroke="#e3342f" stroke-opacity=".55"/><text x="239" y="19" fill="#ffb4ae">APIs</text>
+  </g>
+  <g transform="translate(1004 114)" fill="none" stroke="#e3342f" stroke-opacity=".78" stroke-width="2">
+    <rect width="104" height="82" rx="12"/><path d="M0 24h104M22 0v24"/><circle cx="13" cy="12" r="2" fill="#e3342f"/><circle cx="22" cy="12" r="2" fill="#e3342f"/><path d="m37 46 12 10-12 10m23 0h18"/>
+  </g>
+</svg>

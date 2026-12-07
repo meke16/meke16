@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Technologies I use</title><desc id="desc">Languages, frameworks, and platforms represented across public projects.</desc>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#15171d"/><stop offset="1" stop-color="#1c1013"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="298" rx="20" fill="url(#panel)" stroke="#3a2428" stroke-width="2"/>
+  <text x="34" y="45" fill="#f87171" font-family="ui-monospace,monospace" font-size="14" letter-spacing="2">TOOLS I BUILD WITH</text>
+  <path d="M34 62h932" stroke="#50262a"/>
+  <g font-family="Inter,system-ui,sans-serif">
+    <text x="34" y="99" fill="#f3f4f6" font-size="16" font-weight="700">LANGUAGES</text>
+    <text x="210" y="99" fill="#c5cbd3" font-size="15">PHP · JavaScript · TypeScript · Python · Go · HTML · CSS</text>
+    <path d="M34 118h932" stroke="#ffffff" stroke-opacity=".08"/>
+    <text x="34" y="155" fill="#f3f4f6" font-size="16" font-weight="700">FRAMEWORKS</text>
+    <text x="210" y="155" fill="#c5cbd3" font-size="15">Laravel · Filament · React · Vite · Tailwind CSS</text>
+    <text x="210" y="180" fill="#c5cbd3" font-size="15">FastAPI · Goravel</text>
+    <path d="M34 199h932" stroke="#ffffff" stroke-opacity=".08"/>
+    <text x="34" y="237" fill="#f3f4f6" font-size="16" font-weight="700">PLATFORMS</text>
+    <text x="210" y="237" fill="#c5cbd3" font-size="15">MySQL · Firebase · Cloudinary · Docker</text>
+  </g>
+  <circle cx="951" cy="42" r="5" fill="#e3342f"/><circle cx="932" cy="42" r="5" fill="#b4232a"/><circle cx="913" cy="42" r="5" fill="#772029"/>
+</svg>

@@ -1,85 +1,47 @@
 <div align="center">
 
-# Cherinet Habtamu
+<img src="./assets/hero.svg" width="100%" alt="Cherinet Habtamu — full-stack developer building practical web applications, APIs, and admin tools." />
 
-### Full-stack Developer
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=E3342F&center=true&vCenter=true&width=560&lines=Building+useful+web+applications;Frontend+%E2%80%A2+Backend+%E2%80%A2+APIs;Learning%2C+shipping%2C+improving" alt="Animated introduction" />
-
-I build practical web applications, APIs, and admin tools. I enjoy working across the stack and turning real-world needs into clear, maintainable software.
-
-[![GitHub](https://img.shields.io/badge/GitHub-meke16-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16)
-[![Projects](https://img.shields.io/badge/Explore-Projects-E3342F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16?tab=repositories)
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=E3342F&center=true&vCenter=true&width=560&lines=Building+useful+web+applications;Frontend+%E2%80%A2+Backend+%E2%80%A2+APIs;Learning%2C+shipping%2C+improving" alt="Animated intro: building useful applications, frontend, backend, and APIs." />
 
 </div>
-
----
 
 ## About
 
-- Full-stack developer working across frontend experiences and backend systems.
-- Interested in building useful products, well-structured APIs, and maintainable applications.
-- Exploring a broad toolkit through hands-on projects—from Laravel applications to React interfaces and Go services.
-
-## Tech Stack
-
-Technologies represented across my public projects:
-
-**Languages**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks & tools**
-
-![Laravel](https://img.shields.io/badge/Laravel-E3342F?style=flat-square&logo=laravel&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-8B5CF6?style=flat-square&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Goravel](https://img.shields.io/badge/Goravel-00ADD8?style=flat-square&logo=go&logoColor=white)
-
-**Platforms & services**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-## Featured Projects
-
-### [Educational Content Admin](https://github.com/meke16/tinat-panel)
-A Laravel and Filament application for managing educational content, questions, study materials, and videos.
-
-`Laravel` · `PHP` · `Filament` · `MySQL` · `Tailwind CSS` · `Docker`
-
-### [Medical Expert System](https://github.com/meke16/medical-expert-system)
-A full-stack application with a FastAPI backend and React + Vite frontend for symptom-based guidance.
-
-`Python` · `FastAPI` · `React` · `Vite`
-
-### [Personal Portfolio](https://github.com/meke16/Portfolio)
-A portfolio website with a custom admin experience and integrations for analytics and media.
-
-`JavaScript` · `React` · `Firebase` · `Cloudinary`
-
-### [Blog](https://github.com/meke16/blog)
-A web application exploring Go development with the Goravel framework.
-
-`Go` · `Goravel`
-
-## Find me on GitHub
+I'm **Cherinet Habtamu**, a full-stack developer who enjoys turning practical needs into clear, maintainable software. I work across frontend experiences, backend services, APIs, and admin tools, and learn by building projects end to end.
 
 <div align="center">
 
-[![GitHub profile](https://img.shields.io/badge/Visit-My%20GitHub%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16)
-[![Repositories](https://img.shields.io/badge/Browse-My%20Repositories-E3342F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16?tab=repositories)
+[![GitHub profile](https://img.shields.io/badge/GitHub-meke16-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16)
+[![Explore projects](https://img.shields.io/badge/Explore-Projects-E3342F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meke16?tab=repositories)
+
+</div>
+
+## Selected Work
+
+<a href="https://github.com/meke16/tinat-panel"><img src="./assets/project-education.svg" width="100%" alt="Educational Content Admin — Laravel and Filament app for managing learning content, questions, study materials, and videos." /></a>
+
+<a href="https://github.com/meke16/medical-expert-system"><img src="./assets/project-medical.svg" width="100%" alt="Medical Expert System — FastAPI backend and React frontend for symptom-based guidance." /></a>
+
+<a href="https://github.com/meke16/Portfolio"><img src="./assets/project-portfolio.svg" width="100%" alt="Personal Portfolio — portfolio website with a custom admin experience and analytics and media integrations." /></a>
+
+<a href="https://github.com/meke16/blog"><img src="./assets/project-blog.svg" width="100%" alt="Go Blog — a web application exploring Go development with Goravel." /></a>
+
+## Tech Stack
+
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: PHP, JavaScript, TypeScript, Python, Go, HTML, CSS, Laravel, Filament, React, Vite, Tailwind CSS, FastAPI, Goravel, MySQL, Firebase, Cloudinary, and Docker." />
+
+**Languages:** PHP · JavaScript · TypeScript · Python · Go · HTML · CSS  
+**Frameworks & tools:** Laravel · Filament · React · Vite · Tailwind CSS · FastAPI · Goravel  
+**Platforms & services:** MySQL · Firebase · Cloudinary · Docker
+
+## GitHub Activity
+
+<img src="./assets/activity.svg" width="100%" alt="Explore Cherinet's public repositories and recent GitHub activity." />
+
+<div align="center">
+
+[Browse repositories and activity](https://github.com/meke16?tab=repositories)
 
 </div>
 
@@ -87,6 +49,6 @@ A web application exploring Go development with the Goravel framework.
 
 <div align="center">
 
-Thanks for visiting. Browse [my repositories](https://github.com/meke16?tab=repositories) to see what I'm building.
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting — keep building." />
 
 </div>
