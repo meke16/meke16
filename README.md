@@ -35,6 +35,16 @@ I'm **Cherinet Habtamu**, a full-stack developer who enjoys turning practical ne
 **Frameworks & tools:** Laravel · Filament · React · Vite · Tailwind CSS · FastAPI · Goravel  
 **Platforms & services:** MySQL · Firebase · Cloudinary · Docker
 
+## 3D Contribution City
+
+<a href="https://github.com/meke16"><img src="./assets/contribution-city.svg" width="100%" alt="Isometric visualization of Cherinet's GitHub contribution levels over the rolling year. Snapshot from December 7, 2026; click to view the live profile graph." /></a>
+
+<div align="center">
+
+*Static snapshot of public contribution levels; visit [my GitHub profile](https://github.com/meke16) for the live graph.*
+
+</div>
+
 ## GitHub Activity
 
 <img src="./assets/activity.svg" width="100%" alt="Explore Cherinet's public repositories and recent GitHub activity." />
